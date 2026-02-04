@@ -1,0 +1,33 @@
+.container {
+    height: 60px;
+    border-bottom: 2px solid gray;
+    border-radius: 10px;
+    display: flex;
+    justify-content: start;
+    gap: 500px;
+    background-color: #ECFEFF;
+}
+
+.cast {
+    padding-top: 5px;
+    font-size: xx-large;
+    font-family: 'Times New Roman', Times, serifn;
+    color: #0F766E;
+    
+}
+
+.main {
+    /* margin-left: 990px; */
+    text-decoration: none;
+    
+}
+
+
+
+.input {
+    border: 1px solid gray;
+    border-radius: 10px;
+    width: 300px;
+    height: 28px;
+    margin-top: 15px;
+}

@@ -1,0 +1,241 @@
+/* .button {
+    border: 2px solid black;
+    width: 10px;
+    
+    
+}
+
+.inp {
+    width: 300px;
+    margin-bottom: 10px;
+
+}
+
+.main {
+    
+    
+} */
+
+/* .border{
+    border-radius: 10px;
+    border: 2px solid gray;
+    width: 450px;
+    height: 250px;
+    /* margin-left: 200px;
+    margin-top: 200px; 
+} */
+
+/* .border {
+    background-color: white;
+    border-radius: 10px;
+    border: 2px solid black;
+    width: 450px;
+    padding: 20px;
+}
+
+
+.head {
+    text-align: center;
+    font-size: x-large;
+    margin-top: 20px;
+}
+
+.input {
+    width:200px;
+    border: 3px solid black;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    margin-top: 20px;
+    height: 20px;
+    margin-left: 28px;
+}
+
+.button {
+    width: 100px;
+    margin-left: 25px;
+    display: flex;
+    border-radius: 5px;
+    
+    gap: 8px;
+   
+    color: white;
+    height: 30px;
+
+}
+
+.mainclss {
+    display: flex;
+    justify-content: center;
+
+}
+
+.name {
+    margin-left: 9px;
+    color: black;
+    font-size: 20px;
+}
+
+.pass {
+    margin-left: 5px;
+   width:200px;
+    border: 3px solid black;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    margin-top: 20px;
+    height: 20px;
+   
+}
+
+.mainhead {
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+}  */
+
+/* .mainhead {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.bor {
+    border: 2px solid black;
+}
+
+.submit {
+    text-align: center;
+    background-color: green;
+    color: white;
+    border-radius: 8px;
+}
+
+.cancel {
+    text-align: center;
+    background-color: green;
+    color: white;
+    border-radius: 8px;
+}
+
+.img {
+   border-radius: 8px;
+    width: 450px;
+    height: 250px;
+    /* margin-left: 200px;
+    margin-top: 200px; 
+
+}
+
+.bg {
+    background-color: rgb(233, 154, 8);
+} */
+
+.bg {
+    background-color: teal;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.mainhead {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.card {
+    background-color: #FFFFFF;
+    width: 390px;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.95);
+    text-align: center;
+}
+
+/* Logo */
+/* .logo {
+    width: 56px;
+    height: 56px;
+    background-color: #0F766E;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin: 0 auto 12px;
+} */
+
+/* Text */
+.head {
+    color: #0F766E;
+    margin-bottom: 4px;
+}
+
+/* .subtext {
+    color: #6B7280;
+    font-size: 14px;
+    margin-bottom: 26px;
+} */
+
+/* Inputs */
+.field {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+.field label {
+    font-size: 14px;
+    color: #374151;
+}
+
+.input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1.5px solid #D1D5DB;
+}
+
+.input:focus {
+    outline: none;
+    border-color: #0F766E;
+}
+
+/* Forgot */
+.forgot {
+    text-align: right;
+    font-size: 13px;
+    margin-bottom: 20px;
+    color: #0F766E;
+}
+
+ .forgot a {
+    color: #0F766E;
+    text-decoration: none;
+} 
+
+/* Button */
+.submit {
+    width: 100%;
+    padding: 10px;
+    background-color: #0F766E;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+ .submit:hover {
+    background-color: #115E59;
+
+} 
+
+/* Footer */
+/* .footerText {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #6B7280;
+} */

@@ -1,0 +1,38 @@
+.container {
+
+    border-right: 2px solid gray;
+    height: 1000px;
+    width: 250px;
+    padding-top: 30px;
+    
+}
+
+.item:hover {
+    background-color:rgb(88, 169, 169);
+    height: 20px;
+    color: white;
+    
+    
+    
+}
+
+.item {
+    border: 1px ;
+    border-radius:6px;
+    /* margin-left: 2px; */
+    text-align: center;
+    color: #679f9a;
+    padding-top: 10px;
+    padding-bottom: 20px;
+    
+}
+
+.item1 {
+    text-decoration: none;
+    color:teal;
+    font-size: 18px;
+}
+
+.item1:hover {
+    color: white;
+}

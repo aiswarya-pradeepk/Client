@@ -1,0 +1,86 @@
+/* .mainborder {
+    height: 90px;
+    box-shadow: 0 4px 10px rgba(0, 1, 0.25, 0.95);
+    background-color: #ECFEFF;
+    
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 30px;
+    border-bottom: 1.5px solid #D1D5DB;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: 600;
+    color: #0F766E;
+}
+
+.navmain {
+    display: flex;
+    justify-content: right;
+    gap: 7px;
+    color: #0F766E;
+} */
+
+.mainborder {
+    height: 90px;
+    background-color: #ECFEFF;
+}
+
+/* Navbar container */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    padding: 0 40px;
+    background-color: #ECFEFF;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.95);
+}
+
+/* Logo */
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0F766E;
+}
+
+/* Right-side nav items */
+.navmain {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Login link */
+.navlink {
+    text-decoration: none;
+    color: #0F766E;
+    font-weight: 500;
+    padding: 8px 14px;
+    /* transition: all 0.2s ease; */
+}
+
+.navlink:hover {
+    background-color: rgba(15, 118, 110, 0.1);
+    border-radius: 6px;
+}
+
+/* Registration button */
+.navlinkPrimary {
+    text-decoration: none;
+    background-color: #0F766E;
+    color: #ffffff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 500;
+    /* transition: all 0.2s ease; */
+}
+
+.navlinkPrimary:hover {
+    background-color: #0d5f59;
+}

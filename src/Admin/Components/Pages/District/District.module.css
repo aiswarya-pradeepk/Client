@@ -1,0 +1,81 @@
+.main {
+    border: 3px solid teal;
+    border-radius: 6px;
+    width: 1200px;
+    height: 180px;
+    margin-left: 25px;
+    margin-top: 45px;
+}
+
+.input {
+    border:3px solid teal;
+    border-radius: 5px;
+    margin-bottom: 8px;
+    margin-top: 20px;
+    margin-left: 7px;
+    width: 370px;
+    height: 28px;
+
+}
+
+.button {
+    
+   width: 80px;
+    border-radius: 9px;
+    background-color: teal;
+    color: white;
+    margin: 5px;
+    
+}
+
+.button:hover {
+  cursor: pointer;
+}
+
+.head {
+    margin-top: 20px;
+    padding-left: 580px;
+    color: teal;
+}
+
+.btmain {
+    display: flex;
+    gap: 6px;
+    margin-top: 20px;
+    justify-content: center;
+    
+}
+
+.mainhead {
+    margin-left: 10px;
+    margin-top: 20px;
+    padding-left: 310px;
+    color: teal;
+}
+
+.second,
+.row {
+  border: 2px solid black;
+  display: flex;
+  width: 900px;
+  margin-left: 150px;
+  color: teal;
+}
+
+.second {
+  margin-top: 50px;
+  font-weight: bold;
+}
+
+.row {
+  border-top: none;
+}
+
+.s1 {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  border-right: 2px solid black;
+}
+
+
